@@ -50,7 +50,13 @@ The project was built with AI coding agents (**Claude** and **Gemini**). The age
 3. **Verify everything.** I reviewed the generated code and covered it with **100+ Pest feature tests** (upload wizard, viewer, admin roles, legacy import, merging and more). The legacy import was checked against the real production database dump.
 4. **Security first.** Removing the secret-URL login, moving all credentials to environment variables and keeping secrets out of the repository were explicit requirements, not afterthoughts.
 
-<!-- TODO (Nenad): add 2–3 sentences of your own. What exactly did you work on, and what is one concrete example where the AI got something wrong and how you caught it? -->
+### My role
+
+My SICEF colleague **Andreja** started the project and set up its initial version. I then took over and developed most of what is there today. My main contributions:
+
+- **Correcting the AI on the database design.** The agent's first database proposals didn't match how the faculty actually organizes its curriculum. I caught the mistakes and corrected the structure so the tables and relations reflect reality: accreditations, majors, modules and courses by semester.
+- **Frontend from a UX/UI perspective.** Several components the AI generated worked but were awkward to use or visually inconsistent. Drawing on my UI/UX design background, I reworked them: layout, visual hierarchy, clarity of actions and behaviour on mobile.
+- **Supervising the data migration.** I oversaw the migration from the legacy database and checked that the old exam papers, courses and files actually appear correctly on the new site.
 
 ## Tech stack
 
@@ -64,4 +70,4 @@ The project was built with AI coding agents (**Claude** and **Gemini**). The age
 
 ---
 
-Built for [SICEF](https://sicef.info). Showcase maintained by [Nenad Đorđević](https://github.com/nenad2).
+Built for [SICEF](https://sicef.info) by Andreja and [Nenad Đorđević](https://github.com/nenad2).
